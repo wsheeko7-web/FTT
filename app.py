@@ -5,7 +5,7 @@ import pandas as pd
 
 # Настройки страницы
 st.set_page_config(
-    page_title="MY STUDY SPACE",
+    page_title="MY STU SPACE",
     page_icon="🌙",
     layout="wide"
 )
