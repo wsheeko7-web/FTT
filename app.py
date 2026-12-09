@@ -43,7 +43,7 @@ div[data-testid="stMetric"] {
 """, unsafe_allow_html=True)
 
 # Заголовок
-st.title("🌙 MY STUDY SPACE")
+st.title("🌙 MY SPACE")
 st.caption("YOUR PERSONAL STUDENT DASHBOARD")
 st.divider()
 
